@@ -1,0 +1,26 @@
+{
+  "model": [
+    "openai:gpt-4o-mini"
+  ],
+  "temperature": [
+    "0.8"
+  ],
+  "api_params_dropped": [],
+  "tokens_prompt": 35176,
+  "tokens_completion": 95315,
+  "n_tasks": 30,
+  "n_runs": 120,
+  "n_api_errors_excluded": 0,
+  "n_pass": 46,
+  "pass_rate": 0.3833,
+  "n_pass_duplicates_removed": 0,
+  "n_kept": 46,
+  "n_rejected": 74,
+  "reject_reasons": {
+    "sai đáp số": 74
+  },
+  "tasks_all_pass": 6,
+  "tasks_all_fail": 13,
+  "tasks_mixed": 11,
+  "n_dpo_pairs": 16
+}

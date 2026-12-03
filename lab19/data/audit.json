@@ -1,0 +1,148 @@
+{
+  "auditor": "Lý Thành Lập",
+  "method": "20 mẫu ngẫu nhiên (random.Random(0)) từ kept+rejected; mỗi mẫu đọc lời giải, kiểm dòng ANSWER; đáp án chuẩn của cả 30 task được tính lại độc lập từ chữ trong đề bằng Fraction: khớp 30/30",
+  "n": 20,
+  "agree": 20,
+  "items": [
+    {
+      "task_id": "bill-4",
+      "sample": 2,
+      "verdict": "FAIL",
+      "agree": true,
+      "note": "dòng ANSWER khớp đúng con số model kết luận trong lời giải; model sai thật; model tính tổng sau khuyến mãi = 1.442.370 (sai), từ đó trừ voucher -> 1.422.370; đáp án đúng 1.241.870"
+    },
+    {
+      "task_id": "bill-23",
+      "sample": 2,
+      "verdict": "FAIL",
+      "agree": true,
+      "note": "dòng ANSWER khớp đúng con số model kết luận trong lời giải; model sai thật"
+    },
+    {
+      "task_id": "bill-22",
+      "sample": 2,
+      "verdict": "FAIL",
+      "agree": true,
+      "note": "dòng ANSWER khớp đúng con số model kết luận trong lời giải; model sai thật"
+    },
+    {
+      "task_id": "bill-2",
+      "sample": 3,
+      "verdict": "PASS",
+      "agree": true,
+      "note": "dòng ANSWER khớp đúng con số model kết luận trong lời giải; đáp số khớp đáp án chuẩn"
+    },
+    {
+      "task_id": "bill-26",
+      "sample": 0,
+      "verdict": "FAIL",
+      "agree": true,
+      "note": "dòng ANSWER khớp đúng con số model kết luận trong lời giải; model sai thật"
+    },
+    {
+      "task_id": "bill-5",
+      "sample": 3,
+      "verdict": "FAIL",
+      "agree": true,
+      "note": "dòng ANSWER khớp đúng con số model kết luận trong lời giải; model sai thật; lệch 1.000 đ do cộng nhầm"
+    },
+    {
+      "task_id": "bill-10",
+      "sample": 1,
+      "verdict": "FAIL",
+      "agree": true,
+      "note": "dòng ANSWER khớp đúng con số model kết luận trong lời giải; model sai thật; tổng các món sai (1.371.310), đúng 1.597.210"
+    },
+    {
+      "task_id": "bill-15",
+      "sample": 1,
+      "verdict": "PASS",
+      "agree": true,
+      "note": "dòng ANSWER khớp đúng con số model kết luận trong lời giải; đáp số khớp đáp án chuẩn"
+    },
+    {
+      "task_id": "bill-20",
+      "sample": 1,
+      "verdict": "PASS",
+      "agree": true,
+      "note": "dòng ANSWER khớp đúng con số model kết luận trong lời giải; đáp số khớp đáp án chuẩn"
+    },
+    {
+      "task_id": "bill-18",
+      "sample": 1,
+      "verdict": "PASS",
+      "agree": true,
+      "note": "dòng ANSWER khớp đúng con số model kết luận trong lời giải; đáp số khớp đáp án chuẩn"
+    },
+    {
+      "task_id": "bill-0",
+      "sample": 1,
+      "verdict": "FAIL",
+      "agree": true,
+      "note": "dòng ANSWER khớp đúng con số model kết luận trong lời giải; model sai thật"
+    },
+    {
+      "task_id": "bill-9",
+      "sample": 1,
+      "verdict": "FAIL",
+      "agree": true,
+      "note": "dòng ANSWER khớp đúng con số model kết luận trong lời giải; model sai thật"
+    },
+    {
+      "task_id": "bill-15",
+      "sample": 3,
+      "verdict": "PASS",
+      "agree": true,
+      "note": "dòng ANSWER khớp đúng con số model kết luận trong lời giải; đáp số khớp đáp án chuẩn"
+    },
+    {
+      "task_id": "bill-8",
+      "sample": 3,
+      "verdict": "FAIL",
+      "agree": true,
+      "note": "dòng ANSWER khớp đúng con số model kết luận trong lời giải; model sai thật"
+    },
+    {
+      "task_id": "bill-10",
+      "sample": 3,
+      "verdict": "FAIL",
+      "agree": true,
+      "note": "dòng ANSWER khớp đúng con số model kết luận trong lời giải; model sai thật; tổng các món sai (1.217.310), đúng 1.597.210"
+    },
+    {
+      "task_id": "bill-12",
+      "sample": 2,
+      "verdict": "PASS",
+      "agree": true,
+      "note": "dòng ANSWER khớp đúng con số model kết luận trong lời giải; đáp số khớp đáp án chuẩn"
+    },
+    {
+      "task_id": "bill-15",
+      "sample": 2,
+      "verdict": "FAIL",
+      "agree": true,
+      "note": "dòng ANSWER khớp đúng con số model kết luận trong lời giải; model sai thật; bỏ sót/tính sai món, tổng 524.000 < ngưỡng nên không dùng voucher; đúng là 635.870"
+    },
+    {
+      "task_id": "bill-20",
+      "sample": 0,
+      "verdict": "PASS",
+      "agree": true,
+      "note": "dòng ANSWER khớp đúng con số model kết luận trong lời giải; đáp số khớp đáp án chuẩn"
+    },
+    {
+      "task_id": "bill-2",
+      "sample": 2,
+      "verdict": "PASS",
+      "agree": true,
+      "note": "dòng ANSWER khớp đúng con số model kết luận trong lời giải; đáp số khớp đáp án chuẩn"
+    },
+    {
+      "task_id": "bill-11",
+      "sample": 0,
+      "verdict": "FAIL",
+      "agree": true,
+      "note": "dòng ANSWER khớp đúng con số model kết luận trong lời giải; model sai thật; cộng nhầm ra 865.890 thay vì 861.890 (kiểm tay từng món), lệch đúng 4.000 đ"
+    }
+  ]
+}

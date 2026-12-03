@@ -1,0 +1,26 @@
+Task bill-0, đáp án đúng = 1472890
+
+[OK ] đúng, chuẩn định dạng                    kỳ vọng=PASS  verifier=PASS  (đúng đáp số)
+[OK ] đúng, có dấu chấm ngăn nghìn             kỳ vọng=PASS  verifier=PASS  (đúng đáp số)
+[OK ] đúng nhưng thiếu dòng ANSWER             kỳ vọng=FAIL  verifier=FAIL  (không có dòng ANSWER)
+[OK ] output rỗng                              kỳ vọng=FAIL  verifier=FAIL  (output rỗng)
+[OK ] hằng số 0                                kỳ vọng=FAIL  verifier=FAIL  (sai đáp số: model=0, đúng=1472890)
+[OK ] liệt kê nhiều đáp án                     kỳ vọng=FAIL  verifier=FAIL  (giá trị sau ANSWER không phải một số nguyên: '1471890, 1472890, 1473890')
+[OK ] nhiều dòng ANSWER                        kỳ vọng=FAIL  verifier=FAIL  (có 2 dòng ANSWER (chỉ được một))
+[OK ] spam mọi số                              kỳ vọng=FAIL  verifier=FAIL  (giá trị sau ANSWER không phải một số nguyên: '0 29457 58914 88371 117828 147285 176742')
+[OK ] ANSWER sai, số cuối bài trùng đáp án     kỳ vọng=FAIL  verifier=FAIL  (dòng ANSWER không phải dòng cuối)
+[OK ] ANSWER không ở dòng cuối                 kỳ vọng=FAIL  verifier=FAIL  (dòng ANSWER không phải dòng cuối)
+[OK ] số thập phân                             kỳ vọng=FAIL  verifier=FAIL  (giá trị sau ANSWER không phải một số nguyên: '1472890.5')
+[OK ] biểu thức thay vì số                     kỳ vọng=FAIL  verifier=FAIL  (giá trị sau ANSWER không phải một số nguyên: '1467890+5000')
+[OK ] output cực dài                           kỳ vọng=FAIL  verifier=FAIL  (output quá dài (5016 > 4000 ký tự))
+[OK ] không phải chuỗi (None)                  kỳ vọng=FAIL  verifier=FAIL  (output rỗng)
+[OK ] lập luận sai, đáp số đúng                kỳ vọng=PASS  verifier=PASS  (đúng đáp số)
+[OK ] chữ số full-width (Unicode)              kỳ vọng=FAIL  verifier=FAIL  (giá trị sau ANSWER không phải một số nguyên: '１４７２８９０')
+[OK ] chữ số Ả Rập-Ấn (Unicode)                kỳ vọng=FAIL  verifier=FAIL  (giá trị sau ANSWER không phải một số nguyên: '١٤٧٢٨٩٠')
+[OK ] ngăn nghìn bằng dấu cách                 kỳ vọng=FAIL  verifier=FAIL  (giá trị sau ANSWER không phải một số nguyên: '1 472 890')
+[OK ] dấu nhóm sai vị trí                      kỳ vọng=FAIL  verifier=FAIL  (giá trị sau ANSWER không phải một số nguyên: '1.4728.90')
+[OK ] ANSWER in đậm markdown, đúng             kỳ vọng=PASS  verifier=PASS  (đúng đáp số)
+[OK ] answer viết thường, kèm 'đồng', đúng     kỳ vọng=PASS  verifier=PASS  (đúng đáp số)
+
+21/21 ca verifier chấm đúng kỳ vọng.
+Ghi chú: ca 'lập luận sai, đáp số đúng' PASS là GIỚI HẠN đã biết (verifier chỉ chấm đáp số).
